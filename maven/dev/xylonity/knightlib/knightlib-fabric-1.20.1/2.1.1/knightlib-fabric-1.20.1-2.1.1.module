@@ -1,0 +1,182 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.xylonity.knightlib",
+    "module": "knightlib-fabric-1.20.1",
+    "version": "2.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.20.1-fabric-api",
+          "version": {
+            "requires": "15.20.0.106"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "knightlib-fabric-1.20.1-2.1.1.jar",
+          "url": "knightlib-fabric-1.20.1-2.1.1.jar",
+          "size": 1424666,
+          "sha512": "7110364066461adb7fc05ef49b7a935f36d18efdd41ab96aae68c06177ef56ebc859a0a640e7b508848ad91b151566bcaffecdbe653d125be4b166e41cc5f3dc",
+          "sha256": "55279f35ff203d045108e7d4b8bead76b696acd9e2b6ff1fa755ed264fe144a5",
+          "sha1": "20791d2d0bd116d41ddb10690a47d95acba45e4e",
+          "md5": "ea1934e2de15ae673bc83f62422e925a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.code.findbugs",
+          "module": "jsr305",
+          "version": {
+            "requires": "3.0.1"
+          }
+        },
+        {
+          "group": "dev.xylonity.knightlib",
+          "module": "knightlib-common-1.20.1",
+          "version": {
+            "requires": "2.1.1"
+          }
+        },
+        {
+          "group": "com.electronwill.night-config",
+          "module": "toml",
+          "version": {
+            "requires": "3.6.6"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.9"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.92.1+1.20.1"
+          }
+        },
+        {
+          "group": "com.terraformersmc",
+          "module": "modmenu",
+          "version": {
+            "requires": "7.2.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "knightlib-fabric-1.20.1-2.1.1.jar",
+          "url": "knightlib-fabric-1.20.1-2.1.1.jar",
+          "size": 1424666,
+          "sha512": "7110364066461adb7fc05ef49b7a935f36d18efdd41ab96aae68c06177ef56ebc859a0a640e7b508848ad91b151566bcaffecdbe653d125be4b166e41cc5f3dc",
+          "sha256": "55279f35ff203d045108e7d4b8bead76b696acd9e2b6ff1fa755ed264fe144a5",
+          "sha1": "20791d2d0bd116d41ddb10690a47d95acba45e4e",
+          "md5": "ea1934e2de15ae673bc83f62422e925a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "knightlib-fabric-1.20.1-2.1.1-sources.jar",
+          "url": "knightlib-fabric-1.20.1-2.1.1-sources.jar",
+          "size": 637936,
+          "sha512": "d0fc2d13046029da3c49c50c6ef2c74613a2662750a604362dd9cfb62ed705973b19c60994590b11351580cddded12b9c0753da3dbf14bce0c0e9b48cb604087",
+          "sha256": "7bcdc2c708649bc4a0708f678f4a6a8c70cde57dd363d806ae417b1072b625fc",
+          "sha1": "7c5487eb8868848480ac8b01c304cefb3c821e87",
+          "md5": "adc272db5f1fa0dc71841901ab6ddef0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "knightlib-fabric-1.20.1-2.1.1-javadoc.jar",
+          "url": "knightlib-fabric-1.20.1-2.1.1-javadoc.jar",
+          "size": 2017797,
+          "sha512": "e38cc0353448b241b68eb8d64d5017cbd1937f8a61dfee7bc2aef8c4860f05dd4e58ef7071fe5fc57564e5487e8c513b7010ca6d1c7e46538e4c9298142bea2f",
+          "sha256": "ad7bf5b98c4892c727982d113b4eed8c28919df571f1abf742ee048fd8240e8e",
+          "sha1": "10883bb43c73b7be713d6b378cd46a2b69b6baaa",
+          "md5": "86e50379c02064012e3a9d50aaa8a171"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.electronwill.night-config",
+          "module": "toml",
+          "version": {
+            "requires": "3.6.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "knightlib-fabric-1.20.1-2.1.1-dev-shadow.jar",
+          "url": "knightlib-fabric-1.20.1-2.1.1-dev-shadow.jar",
+          "size": 1392906,
+          "sha512": "e0ebf74793f3329d4fda36549063272e1dbe2bc45aee126ced2e9fceb3e6137795d13e2baaf7f4c36e44d4c29dfe7d7eb008601d67ad0912375e3feb4c76d49f",
+          "sha256": "51a18284c832baad41d3d106f05e2495cd440aceb5d2c9df79cbf5f1137c4479",
+          "sha1": "aa636612cce40b6f9639cdc6439857ff77ce27c3",
+          "md5": "3fd913d9c1e4dcd9338b46a68b53757e"
+        }
+      ]
+    }
+  ]
+}
