@@ -1,0 +1,257 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.xylonity.tooltipoverhaul",
+    "module": "tooltipoverhaul-fabric-1.20.1",
+    "version": "2.3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.20.1-fabric-api",
+          "version": {
+            "requires": "15.20.0.106"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tooltipoverhaul-fabric-1.20.1-2.3.0.jar",
+          "url": "tooltipoverhaul-fabric-1.20.1-2.3.0.jar",
+          "size": 1245832,
+          "sha512": "dede71d5f3e17f096a80c02234175ec04023e5d533a7da415250deb9357877bddf0446f5698f76e1b93022fccaa5d79fa01ed0b14da9f67b02ba99c8ecca993d",
+          "sha256": "aebf7115a03973ca77d8cbd75341ad8b028a47b10f58ecd53c487b268c90f156",
+          "sha1": "fc8e6f836641e0839d263f290fbdda73cdbf6d0b",
+          "md5": "2410eeb825ab80dc1b07ccf07e23aa6f"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul-fabric-1.20.1",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "fabric",
+          "version": "2.3.0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.code.findbugs",
+          "module": "jsr305",
+          "version": {
+            "requires": "3.0.1"
+          }
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "module": "tooltipoverhaul-common-1.20.1",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "com.electronwill.night-config",
+          "module": "toml",
+          "version": {
+            "requires": "3.6.6"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.19.2"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.92.8+1.20.1"
+          }
+        },
+        {
+          "group": "com.terraformersmc",
+          "module": "modmenu",
+          "version": {
+            "requires": "7.2.2"
+          }
+        },
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.20.1-fabric",
+          "version": {
+            "requires": "15.20.0.106"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tooltipoverhaul-fabric-1.20.1-2.3.0.jar",
+          "url": "tooltipoverhaul-fabric-1.20.1-2.3.0.jar",
+          "size": 1245832,
+          "sha512": "dede71d5f3e17f096a80c02234175ec04023e5d533a7da415250deb9357877bddf0446f5698f76e1b93022fccaa5d79fa01ed0b14da9f67b02ba99c8ecca993d",
+          "sha256": "aebf7115a03973ca77d8cbd75341ad8b028a47b10f58ecd53c487b268c90f156",
+          "sha1": "fc8e6f836641e0839d263f290fbdda73cdbf6d0b",
+          "md5": "2410eeb825ab80dc1b07ccf07e23aa6f"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul-fabric-1.20.1",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "fabric",
+          "version": "2.3.0"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipoverhaul-fabric-1.20.1-2.3.0-sources.jar",
+          "url": "tooltipoverhaul-fabric-1.20.1-2.3.0-sources.jar",
+          "size": 594390,
+          "sha512": "50d29a4cdd3fec642aa4f51e54c7e7796c445b8960ec706046e0ba88e89fbab33eeb95338a7dc5b7e373d195c87016d50eaaa5574152bddf6c10a97722567e9d",
+          "sha256": "7d3644f071723b2b8d3cb0445b0553533fa0df0c21ebff6d5e1cb3ec07a13347",
+          "sha1": "e7de674464fcc96f862bac7478c2c9fd0cf34ab1",
+          "md5": "d27ff766f75118f725a9dfbdd4f45423"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul-fabric-1.20.1",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "fabric",
+          "version": "2.3.0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipoverhaul-fabric-1.20.1-2.3.0-javadoc.jar",
+          "url": "tooltipoverhaul-fabric-1.20.1-2.3.0-javadoc.jar",
+          "size": 926740,
+          "sha512": "890b411437257099c4764931eb949a84f2f6afdd388eefee9151dcf0004ed972dcdce683006f961b3a47b2d33d5da0af80f19575a6f8c38877663e1102fcb34e",
+          "sha256": "ae892798dbae5629fa7f06a01b91599964a1761c74fb3009318465c4f3fdc439",
+          "sha1": "eee063b05114ae3831d8e66ad16e0ad17a758dca",
+          "md5": "e0e1f3a3af0d418180fb0dc5c4ec959a"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul-fabric-1.20.1",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "fabric",
+          "version": "2.3.0"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.electronwill.night-config",
+          "module": "toml",
+          "version": {
+            "requires": "3.6.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tooltipoverhaul-fabric-1.20.1-2.3.0-dev-shadow.jar",
+          "url": "tooltipoverhaul-fabric-1.20.1-2.3.0-dev-shadow.jar",
+          "size": 1222878,
+          "sha512": "b29eb61423dab3a066938c337a2d52883a6f060f0243b4288cc53d1372f4dcd30e1f783ea98d50fd94c4ac1d7930a4565dadd5b867a971ff8b94e5d41b9f3cf9",
+          "sha256": "1ef27dcb61bf2afcd8b18cc5f5497e948936e43713b73c8825d95c567700aac0",
+          "sha1": "f32be9899d9eb8c70f6d1d6b4f645c0b65deffef",
+          "md5": "a8c51a6b1ece73634d61d395d3b85634"
+        }
+      ]
+    }
+  ]
+}

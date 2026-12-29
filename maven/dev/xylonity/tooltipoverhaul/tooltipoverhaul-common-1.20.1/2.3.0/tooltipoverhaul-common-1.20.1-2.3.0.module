@@ -1,0 +1,134 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.xylonity.tooltipoverhaul",
+    "module": "tooltipoverhaul-common-1.20.1",
+    "version": "2.3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11"
+    }
+  },
+  "variants": [
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipoverhaul-common-1.20.1-2.3.0-sources.jar",
+          "url": "tooltipoverhaul-common-1.20.1-2.3.0-sources.jar",
+          "size": 558396,
+          "sha512": "5605c3927421b0267437ecb869f68078cb60ab0ab1c260f51489dfb21a657320c30c829c1a72e65d1148829fbe836621dd64d97b5609ca177225e06cfeed0e4d",
+          "sha256": "e4cc0d222a044bf043e662f3bb187ef91e051da6ccaee74e0d1863ce94ea7bef",
+          "sha1": "17e2159a6b001201a1d7be2171e168a7c5e6c53e",
+          "md5": "89b9e2e05e4dc770b26f95e325616da8"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul-common-1.20.1",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "common",
+          "version": "2.3.0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipoverhaul-common-1.20.1-2.3.0-javadoc.jar",
+          "url": "tooltipoverhaul-common-1.20.1-2.3.0-javadoc.jar",
+          "size": 905181,
+          "sha512": "ed01d3fb202a5f29b3389361ab47cbc8d1dec9f05e447177c8d17dfcfa3d073d40a412ffa656c355627a985edf903b2ad622e9308c102de7c95b7de85aea6ce9",
+          "sha256": "e4a88b1f467defa5840e19645b4254d3e636fd294f9a93406e559accc7e3c3a6",
+          "sha1": "d8c53738f9319fe1ab7552be95522f7abd36f89f",
+          "md5": "506a423fd831dc3ed7f1ecc35ec9fce1"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul-common-1.20.1",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "common",
+          "version": "2.3.0"
+        }
+      ]
+    },
+    {
+      "name": "reobfRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipoverhaul-common-1.20.1-2.3.0.jar",
+          "url": "tooltipoverhaul-common-1.20.1-2.3.0.jar",
+          "size": 993689,
+          "sha512": "e7d71f488248760ebf7697718a2f9f02188692f632d898de4254a2235d9b4613b17eeae925308fd83773a3f760b0a70608832f96de0718d4d72f141d73870e5f",
+          "sha256": "d39dcaec9e6274411a81708a2ac5a1def076995ea9ef5515f76916b2e757c773",
+          "sha1": "5904e31d63d938945336e1fd0d1e130aebad8f35",
+          "md5": "0d2fe7cdb7c6381bd8d6418bb640e219"
+        }
+      ]
+    },
+    {
+      "name": "reobfApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "tooltipoverhaul-common-1.20.1-2.3.0.jar",
+          "url": "tooltipoverhaul-common-1.20.1-2.3.0.jar",
+          "size": 993689,
+          "sha512": "e7d71f488248760ebf7697718a2f9f02188692f632d898de4254a2235d9b4613b17eeae925308fd83773a3f760b0a70608832f96de0718d4d72f141d73870e5f",
+          "sha256": "d39dcaec9e6274411a81708a2ac5a1def076995ea9ef5515f76916b2e757c773",
+          "sha1": "5904e31d63d938945336e1fd0d1e130aebad8f35",
+          "md5": "0d2fe7cdb7c6381bd8d6418bb640e219"
+        }
+      ]
+    }
+  ]
+}

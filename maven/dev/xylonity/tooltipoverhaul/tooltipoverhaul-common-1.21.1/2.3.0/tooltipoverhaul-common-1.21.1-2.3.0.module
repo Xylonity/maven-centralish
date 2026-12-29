@@ -1,0 +1,188 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.xylonity.tooltipoverhaul",
+    "module": "tooltipoverhaul-common-1.21.1",
+    "version": "2.3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.21.1-common-api",
+          "version": {
+            "requires": "19.21.2.313"
+          }
+        },
+        {
+          "group": "dev.emi",
+          "module": "emi-xplat-mojmap",
+          "version": {
+            "requires": "1.1.22+1.21.1"
+          },
+          "thirdPartyCompatibility": {
+            "artifactSelector": {
+              "name": "emi-xplat-mojmap",
+              "type": "jar",
+              "extension": "jar",
+              "classifier": "api"
+            }
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tooltipoverhaul-common-1.21.1-2.3.0.jar",
+          "url": "tooltipoverhaul-common-1.21.1-2.3.0.jar",
+          "size": 992490,
+          "sha512": "916a1d32d0006a3e310da3177f893822740399034ea84f4110b3fe77ec8dbb73e9ce512cc4c5cea51fc94d52043ad47f0edfc0d7c1509545ebe778ce6ffe8671",
+          "sha256": "3ca317619b67bfe075df768e10069bb47a8b530cb47c2e78f0ac69d360739f15",
+          "sha1": "144bb10bc2ae6b08c3bab361d423c7957c7f14aa",
+          "md5": "015cc6de9fbe574f33a8d4a5dc98f915"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul-common-1.21.1",
+          "version": "2.3.0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "mezz.jei",
+          "module": "jei-1.21.1-common",
+          "version": {
+            "requires": "19.21.2.313"
+          }
+        },
+        {
+          "group": "dev.emi",
+          "module": "emi-xplat-mojmap",
+          "version": {
+            "requires": "1.1.22+1.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tooltipoverhaul-common-1.21.1-2.3.0.jar",
+          "url": "tooltipoverhaul-common-1.21.1-2.3.0.jar",
+          "size": 992490,
+          "sha512": "916a1d32d0006a3e310da3177f893822740399034ea84f4110b3fe77ec8dbb73e9ce512cc4c5cea51fc94d52043ad47f0edfc0d7c1509545ebe778ce6ffe8671",
+          "sha256": "3ca317619b67bfe075df768e10069bb47a8b530cb47c2e78f0ac69d360739f15",
+          "sha1": "144bb10bc2ae6b08c3bab361d423c7957c7f14aa",
+          "md5": "015cc6de9fbe574f33a8d4a5dc98f915"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul-common-1.21.1",
+          "version": "2.3.0"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipoverhaul-common-1.21.1-2.3.0-sources.jar",
+          "url": "tooltipoverhaul-common-1.21.1-2.3.0-sources.jar",
+          "size": 562952,
+          "sha512": "a638d491a9d4b545bde1c99d000e2be00ed0943531cfbc597d16d1f33c4803bb3b346ec9550040aa38cca331d74c4591354a915856ced8abf91a3cd54749b149",
+          "sha256": "5cec8bfffbd76b5f9c96c8e859ae9d0a39606ab384e35d3cb14ebcc816becafd",
+          "sha1": "f24e8595f19b46548634954c4055e1405baf0dcb",
+          "md5": "abba241f182b55cff3c65ee4fbd2f226"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul-common-1.21.1",
+          "version": "2.3.0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipoverhaul-common-1.21.1-2.3.0-javadoc.jar",
+          "url": "tooltipoverhaul-common-1.21.1-2.3.0-javadoc.jar",
+          "size": 936624,
+          "sha512": "f5a32773b3c6c1cc2230e92b3471de6e5d27875f19f13b79aa974f5c8733e37882cb28ef137ca2073f1b8936b74f70b6426cbf160cc1991228ff2d18d90bb076",
+          "sha256": "9bd17542e11bb31b99c56182628758cd0dffe8b8320589a2174cf4b88f2d4797",
+          "sha1": "cc7f4f3213106a9a6ff0f5a749fbb2e2ce40b810",
+          "md5": "a85ed3aee75684fe42cebb431a000b94"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul-common-1.21.1",
+          "version": "2.3.0"
+        }
+      ]
+    }
+  ]
+}

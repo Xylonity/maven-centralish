@@ -1,0 +1,134 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.xylonity.tooltipoverhaul",
+    "module": "tooltipoverhaul-forge-1.20.1",
+    "version": "2.3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11"
+    }
+  },
+  "variants": [
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipoverhaul-forge-1.20.1-2.3.0-sources.jar",
+          "url": "tooltipoverhaul-forge-1.20.1-2.3.0-sources.jar",
+          "size": 564391,
+          "sha512": "9cbc4be91d4d83bb9dcd04ec86629a1270bdfe7fd0b61669af72dccee48366b9ee91670dc3e7dcdb7ea58ea10d31028ee1c9ce7e607e03a1a5cee459055419c8",
+          "sha256": "3d90322ddb8597a7b4f58f9edf66327afc35a6c317853b8130bee184fa8ae1e0",
+          "sha1": "8314c3472be6f7e71545bd4a598f321287091310",
+          "md5": "1fe618be9e65b709cb125d1619db5b6b"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul-forge-1.20.1",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "forge",
+          "version": "2.3.0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipoverhaul-forge-1.20.1-2.3.0-javadoc.jar",
+          "url": "tooltipoverhaul-forge-1.20.1-2.3.0-javadoc.jar",
+          "size": 927872,
+          "sha512": "2f7c203505cb6dfcd8e63c9857927f80f01363cd36f5118f4d6452d9b9d02f7555bbced691ef1f981ec347cc14637874e66d2387fddf9b2351389b51a5611936",
+          "sha256": "283523a723620dacea6512a07e9866b26cb580807119b29605d1db8cc86b8f1a",
+          "sha1": "7c98e04c181bcce4362a3d51c94d5446608dc059",
+          "md5": "56549f5cc04710ec67fbab69c3553275"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "tooltipoverhaul-forge-1.20.1",
+          "version": "2.3.0"
+        },
+        {
+          "group": "dev.xylonity.tooltipoverhaul",
+          "name": "forge",
+          "version": "2.3.0"
+        }
+      ]
+    },
+    {
+      "name": "reobfRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tooltipoverhaul-forge-1.20.1-2.3.0.jar",
+          "url": "tooltipoverhaul-forge-1.20.1-2.3.0.jar",
+          "size": 1007738,
+          "sha512": "6d10477ba2b2221af531629c666a05a7be5144dd7822ee153602d1f83141abd97a8a07c9d5bcdeb3e2522ce19acab0ffef7076e58b6b0c388ead5044a6d83c39",
+          "sha256": "d80bc3bc79ad54aeb08c2a546259d79e9f1a2fadcfdbc380eddbdd00cb147f37",
+          "sha1": "392b5c6d2b92384a46bcb4d86e6e096b4a5fddb8",
+          "md5": "1212fc547aa7b843bc4457d790d117e1"
+        }
+      ]
+    },
+    {
+      "name": "reobfApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "tooltipoverhaul-forge-1.20.1-2.3.0.jar",
+          "url": "tooltipoverhaul-forge-1.20.1-2.3.0.jar",
+          "size": 1007738,
+          "sha512": "6d10477ba2b2221af531629c666a05a7be5144dd7822ee153602d1f83141abd97a8a07c9d5bcdeb3e2522ce19acab0ffef7076e58b6b0c388ead5044a6d83c39",
+          "sha256": "d80bc3bc79ad54aeb08c2a546259d79e9f1a2fadcfdbc380eddbdd00cb147f37",
+          "sha1": "392b5c6d2b92384a46bcb4d86e6e096b4a5fddb8",
+          "md5": "1212fc547aa7b843bc4457d790d117e1"
+        }
+      ]
+    }
+  ]
+}
