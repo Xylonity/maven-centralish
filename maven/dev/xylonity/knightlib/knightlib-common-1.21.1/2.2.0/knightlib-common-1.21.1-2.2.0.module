@@ -1,0 +1,148 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.xylonity.knightlib",
+    "module": "knightlib-common-1.21.1",
+    "version": "2.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.8"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "knightlib-common-1.21.1-2.2.0.jar",
+          "url": "knightlib-common-1.21.1-2.2.0.jar",
+          "size": 1177265,
+          "sha512": "2306cfa57ded8912486c3e11e89ed01ce94b9835581831ae9153e1d12be6b826bcf29567d07792fbbcd9095ff4717719cd1907e864f0598d07ab1daa17e5a1e0",
+          "sha256": "b47a082fd839d64149bf98f705b4882256ad380ca4ac7a895e108be375f70793",
+          "sha1": "5a290763651952ebd9232df82b1e0ed626d2aed2",
+          "md5": "5616b2b93beca9640c7334d40a79790a"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib",
+          "version": "2.2.0"
+        },
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib-common-1.21.1",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "knightlib-common-1.21.1-2.2.0.jar",
+          "url": "knightlib-common-1.21.1-2.2.0.jar",
+          "size": 1177265,
+          "sha512": "2306cfa57ded8912486c3e11e89ed01ce94b9835581831ae9153e1d12be6b826bcf29567d07792fbbcd9095ff4717719cd1907e864f0598d07ab1daa17e5a1e0",
+          "sha256": "b47a082fd839d64149bf98f705b4882256ad380ca4ac7a895e108be375f70793",
+          "sha1": "5a290763651952ebd9232df82b1e0ed626d2aed2",
+          "md5": "5616b2b93beca9640c7334d40a79790a"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib",
+          "version": "2.2.0"
+        },
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib-common-1.21.1",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "knightlib-common-1.21.1-2.2.0-sources.jar",
+          "url": "knightlib-common-1.21.1-2.2.0-sources.jar",
+          "size": 600585,
+          "sha512": "6e50d824dc1c93bfec1fcf37deab9439bf13d3b57c73bcb0d483d8ce531bc3a7c912bd46132e5967b807683797b2f6c50fd1b8feeee5c4c5afeecf12271dc16e",
+          "sha256": "f43f6b6c91fbe31f85abdf9b6fa03b220cbd4a2cd01afc7156502e32c6519b0a",
+          "sha1": "a5e62282ed27bb315d7e53b32c3828a2821b74e6",
+          "md5": "6a8286d060ce08aef67b6dd45ca1e2b9"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib",
+          "version": "2.2.0"
+        },
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib-common-1.21.1",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "knightlib-common-1.21.1-2.2.0-javadoc.jar",
+          "url": "knightlib-common-1.21.1-2.2.0-javadoc.jar",
+          "size": 2028167,
+          "sha512": "d78afbf4c9c6591eed96f7d62def9093870b95bf00e65bad080d7262862b3786e4b9665cb77d4b83f8234a0149eda6e3e1259edc386338f0e0aac66a0419a03d",
+          "sha256": "d771825d15d184bfac0292d39eaa63491d09c77bcf7fc8c0d97a42aabd761b97",
+          "sha1": "e5b487f85c11707394ecfc8f6239c8e7d1eadc02",
+          "md5": "bbd0d506a3b02f9a41f23f952c96e2c5"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib",
+          "version": "2.2.0"
+        },
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib-common-1.21.1",
+          "version": "2.2.0"
+        }
+      ]
+    }
+  ]
+}

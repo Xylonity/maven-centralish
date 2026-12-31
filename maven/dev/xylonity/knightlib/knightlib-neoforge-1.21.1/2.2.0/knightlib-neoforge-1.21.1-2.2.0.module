@@ -1,0 +1,148 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.xylonity.knightlib",
+    "module": "knightlib-neoforge-1.21.1",
+    "version": "2.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.8"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "knightlib-neoforge-1.21.1-2.2.0.jar",
+          "url": "knightlib-neoforge-1.21.1-2.2.0.jar",
+          "size": 1250640,
+          "sha512": "0eafcc6762dff98fbbe85e6f6e6b325fd78862db5a9773ddfa30330599e0ac5fbb42ed82a241110a15cdb5f6f39fb14ab298395bf80d85e4e470df45eea2cad3",
+          "sha256": "5bfdc37a0e06c2c060c0d241cbda47903c40510608c869ee8f1d0a8c8e5e07b4",
+          "sha1": "81ffad02caa7e5ec9b8da726c05779057fce3388",
+          "md5": "fa72de0d3e07e7c2524b32b3e2ddfd6e"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib",
+          "version": "2.2.0"
+        },
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib-neoforge-1.21.1",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "knightlib-neoforge-1.21.1-2.2.0.jar",
+          "url": "knightlib-neoforge-1.21.1-2.2.0.jar",
+          "size": 1250640,
+          "sha512": "0eafcc6762dff98fbbe85e6f6e6b325fd78862db5a9773ddfa30330599e0ac5fbb42ed82a241110a15cdb5f6f39fb14ab298395bf80d85e4e470df45eea2cad3",
+          "sha256": "5bfdc37a0e06c2c060c0d241cbda47903c40510608c869ee8f1d0a8c8e5e07b4",
+          "sha1": "81ffad02caa7e5ec9b8da726c05779057fce3388",
+          "md5": "fa72de0d3e07e7c2524b32b3e2ddfd6e"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib",
+          "version": "2.2.0"
+        },
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib-neoforge-1.21.1",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "knightlib-neoforge-1.21.1-2.2.0-sources.jar",
+          "url": "knightlib-neoforge-1.21.1-2.2.0-sources.jar",
+          "size": 633950,
+          "sha512": "2e1e5c5660630b34da8b4d5eee29b08024fbd00c97ae7a9c2cf794d1bf9d38089ffbf9f9cae4d2d4666edac242a06f8fef90651940137434d2e1acebbf9383af",
+          "sha256": "cad8764454955a04ec012ba7864fb36342ecd968c058909f9a8a93f7ee3bf43a",
+          "sha1": "11309c6ead74c87fb04bd98cb6f3f26c5a479439",
+          "md5": "7a0566a1095eafb646c92688d3625b3a"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib",
+          "version": "2.2.0"
+        },
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib-neoforge-1.21.1",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "knightlib-neoforge-1.21.1-2.2.0-javadoc.jar",
+          "url": "knightlib-neoforge-1.21.1-2.2.0-javadoc.jar",
+          "size": 2171093,
+          "sha512": "31b7418019721862d66652c1ba84c8e998e4929fa4052e8d73395019b1c3b37d41eecd664d420737e2f3384cba364f1dab2ba6c912902a57e0f7e87d6019473c",
+          "sha256": "3c62cabd2eb6deaf9a9be4a9132efd9b11ad8ba43d99238b9536e0edc81fedc2",
+          "sha1": "0f166cba084a1637f4a985d568efadc05e2c899d",
+          "md5": "1b7c9a22dd6d49ae1b191f0306081f1a"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib",
+          "version": "2.2.0"
+        },
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib-neoforge-1.21.1",
+          "version": "2.2.0"
+        }
+      ]
+    }
+  ]
+}

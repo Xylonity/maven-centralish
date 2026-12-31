@@ -1,0 +1,109 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.xylonity.knightlib",
+    "module": "knightlib-common-1.20.1",
+    "version": "2.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.10"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "knightlib-common-1.20.1-2.2.0.jar",
+          "url": "knightlib-common-1.20.1-2.2.0.jar",
+          "size": 1167567,
+          "sha512": "77c304f3dd93b8d011c4b045927ac16e3ad7a1238ca55ff42645e2919a9e614775bddbb4a930c4b427c4c7d7ed84450d81713b90c685bb7f015ca9cef65bd6c2",
+          "sha256": "6d1264da534b29657aa01f5b7f038367619319db8432e050cff22509606bcbf8",
+          "sha1": "101cafc402915d1d8338ff8009605c814d13d295",
+          "md5": "6ad4ae40f371d9543073434d624cb1fd"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.code.findbugs",
+          "module": "jsr305",
+          "version": {
+            "requires": "3.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "knightlib-common-1.20.1-2.2.0.jar",
+          "url": "knightlib-common-1.20.1-2.2.0.jar",
+          "size": 1167567,
+          "sha512": "77c304f3dd93b8d011c4b045927ac16e3ad7a1238ca55ff42645e2919a9e614775bddbb4a930c4b427c4c7d7ed84450d81713b90c685bb7f015ca9cef65bd6c2",
+          "sha256": "6d1264da534b29657aa01f5b7f038367619319db8432e050cff22509606bcbf8",
+          "sha1": "101cafc402915d1d8338ff8009605c814d13d295",
+          "md5": "6ad4ae40f371d9543073434d624cb1fd"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "knightlib-common-1.20.1-2.2.0-sources.jar",
+          "url": "knightlib-common-1.20.1-2.2.0-sources.jar",
+          "size": 588217,
+          "sha512": "ae5a4911621ea8cb1fe3badcd4b02a67e32a077b8fd34f2a779a02a240d04861a7c6ff8ffa1a40cf040f773b8e2c3788a19824d64564879b82c72ba345ef8a34",
+          "sha256": "fb244953f14bac56a2e751d9f83b98e405a7e4e0280ad182339683e22dddf78a",
+          "sha1": "2d3e74398310e4b89f9c3e0e6581274e4d466f34",
+          "md5": "c8728553a1f24e6a1dcc65b8374dd927"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "knightlib-common-1.20.1-2.2.0-javadoc.jar",
+          "url": "knightlib-common-1.20.1-2.2.0-javadoc.jar",
+          "size": 1973321,
+          "sha512": "6c2791372f00265e5f3f40370ab48f4735da4ca4194e9bd9846d15e01f181acf8fb0f5e1454fbadd7b945eae58e70691eca849cf1ebb03bde9dd2d824f32a98f",
+          "sha256": "b806cab122ae3239ee27ef0e6a2ff27ac146997df4001addfba913788e1d61de",
+          "sha1": "206f74152277b545acdbdc01f223d40ad0d1bef7",
+          "md5": "ff8655784deddc4299f2da5ad2bf0e18"
+        }
+      ]
+    }
+  ]
+}

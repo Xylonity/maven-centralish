@@ -1,0 +1,207 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.xylonity.knightlib",
+    "module": "knightlib-fabric-1.21.1",
+    "version": "2.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.8"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "knightlib-fabric-1.21.1-2.2.0.jar",
+          "url": "knightlib-fabric-1.21.1-2.2.0.jar",
+          "size": 1499772,
+          "sha512": "fa3ed4e51111a932c53fe79688b69639cbcff35a08f4a4ba3917549ebc0a5faef6b8548424d2c140d2ebb4aa1c79a7780bb27822c1c7bdb0e6905ee17daebc7b",
+          "sha256": "f8a07221ebf84205f536d8919e8b12b1b01ff8e6aca2be8f338cc10a2d9ac16a",
+          "sha1": "3ba0d864550e37084dc241a70d027bbf78b7c48d",
+          "md5": "4ca3e5157628522bdae7259dc3a0308e"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib",
+          "version": "2.2.0"
+        },
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib-fabric-1.21.1",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.electronwill.night-config",
+          "module": "toml",
+          "version": {
+            "requires": "3.6.6"
+          }
+        },
+        {
+          "group": "com.terraformersmc",
+          "module": "modmenu",
+          "version": {
+            "requires": "11.0.4"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.16.9"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.109.0+1.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "knightlib-fabric-1.21.1-2.2.0.jar",
+          "url": "knightlib-fabric-1.21.1-2.2.0.jar",
+          "size": 1499772,
+          "sha512": "fa3ed4e51111a932c53fe79688b69639cbcff35a08f4a4ba3917549ebc0a5faef6b8548424d2c140d2ebb4aa1c79a7780bb27822c1c7bdb0e6905ee17daebc7b",
+          "sha256": "f8a07221ebf84205f536d8919e8b12b1b01ff8e6aca2be8f338cc10a2d9ac16a",
+          "sha1": "3ba0d864550e37084dc241a70d027bbf78b7c48d",
+          "md5": "4ca3e5157628522bdae7259dc3a0308e"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib",
+          "version": "2.2.0"
+        },
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib-fabric-1.21.1",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "knightlib-fabric-1.21.1-2.2.0-sources.jar",
+          "url": "knightlib-fabric-1.21.1-2.2.0-sources.jar",
+          "size": 685814,
+          "sha512": "e02f8a22dd8584fd4c47740ce90d3a02d7534d9b91aa2b7df9e9abb381e031b26df05bb549d601fba2a575e1076725165f06fdcb80b0fea70e74aa1a82f0d172",
+          "sha256": "b65504b994ff1182d0e0fe311d1ccadc171c1bd1cace8d3d53c93d4c401fdb5d",
+          "sha1": "7b576887d194ea21b0bfbd461cfb9ee742dc6cc7",
+          "md5": "6a789881847e274ad75d60a96666766a"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib",
+          "version": "2.2.0"
+        },
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib-fabric-1.21.1",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "knightlib-fabric-1.21.1-2.2.0-javadoc.jar",
+          "url": "knightlib-fabric-1.21.1-2.2.0-javadoc.jar",
+          "size": 2163375,
+          "sha512": "aaec77debeb06ac3827a9a735852edae5277192f9d80eddf825cf75cbb9815b096746f64b16c7f8d10dbaf9a950f9d9bc58ecd93b34b3d11d5437a348b685772",
+          "sha256": "f3c8cd6dbeb5048997bfa845f4f4c5fee2f30bf7b2fa80190b71f9fc8ee43fc7",
+          "sha1": "0cdf57eca025b8c31ba795a7de1b400e8e6eec6b",
+          "md5": "da2958d1c6ab92dbf0c198bd5134ae96"
+        }
+      ],
+      "capabilities": [
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib",
+          "version": "2.2.0"
+        },
+        {
+          "group": "dev.xylonity.knightlib",
+          "name": "knightlib-fabric-1.21.1",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.electronwill.night-config",
+          "module": "toml",
+          "version": {
+            "requires": "3.6.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "knightlib-fabric-1.21.1-2.2.0-dev-shadow.jar",
+          "url": "knightlib-fabric-1.21.1-2.2.0-dev-shadow.jar",
+          "size": 1468296,
+          "sha512": "6cdcc788bfb3563b3fb79beac4cb6047142f372c4efbc902fca67e2191680c3d93c1180449b58fa307b8385b40c5a6095a779edc4b2e9ff1818c894a0ded7c87",
+          "sha256": "110a86049b6d8e7b39122e15e10716b981a96a03f853ace95ae23b3347ddae1c",
+          "sha1": "ab162fdad1c623dd4456d848b20a1011c8cb7e05",
+          "md5": "66e651f720886698db881743b305b5ed"
+        }
+      ]
+    }
+  ]
+}
